@@ -23,3 +23,5 @@ npm run build
 - 生产环境的 `.env`、数据库连接、邮件授权码、门禁哈希、管理员密码和签名文件均未上传。
 - 本仓库中的前端源代码采用 **GNU General Public License v3.0（GPL-3.0-only）**，详见 [LICENSE](LICENSE)。
 - 该许可证只覆盖本仓库公开的前端源码；服务端、数据库、风控和客户端私有代码不在本仓库内，也不随本许可证授权。
+
+Copyright (C) 2026 MineKUai0
